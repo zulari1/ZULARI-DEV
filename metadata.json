@@ -1,0 +1,6 @@
+{
+  "name": "Zulari AI Services Dashboard",
+  "description": "A dashboard for approved users to access paid AI services like Research AI, Web AI Assistant, and more, all powered by n8n webhooks.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
